@@ -160,11 +160,20 @@
 
 @media (max-width: 768px) {
   .header {
-    padding: 24px var(--margin-mobile);
+    padding: 16px var(--margin-mobile);
+  }
+  
+  .logo {
+    width: 140px !important;
+    height: auto !important;
   }
   
   .hero {
-    padding: calc(var(--section-gap) + 40px) var(--margin-mobile) var(--section-gap);
+    padding: 100px var(--margin-mobile) 60px;
+  }
+  
+  .heroTitle {
+    margin-bottom: calc(var(--spacing-unit) * 1.5);
   }
   
   .formContainer {

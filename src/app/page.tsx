@@ -32,7 +32,7 @@ export default function Home() {
         </h2>
 
         <p className={`${styles.heroDescription} body-lg animate-fade-in`} style={{ animationDelay: '0.15s' }}>
-          We don't just make pretty videos. We build data-driven video creatives that stop the scroll and drive results. Join the waitlist for early access.
+          We don&apos;t just make pretty videos. We build data-driven video creatives that stop the scroll and drive results. Join the waitlist for early access.
         </p>
 
         <div className={`${styles.formContainer} animate-fade-in`} style={{ animationDelay: '0.2s' }}>
