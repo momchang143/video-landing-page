@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ["latin"], variable: '--font-inter' });
+const playfair = Playfair_Display({ subsets: ["latin"], variable: '--font-playfair' });
 
 export const metadata: Metadata = {
-  title: "Premium Video Production | Beta Waitlist",
-  description: "Join the waitlist for our premium video production services. We specialize in high-end commercial, documentary, and promo videos.",
+  title: "Performance Creative System | Beta Waitlist",
+  description: "From High-Converting Ads to Cinematic Brand Films. Join the waitlist for early access.",
 };
 
 export default function RootLayout({
@@ -15,8 +16,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      {/* Fallback to Inter while the Metropolis font files are pending */}
+    <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
       <body className={inter.className}>{children}</body>
     </html>
   );

@@ -24,13 +24,15 @@ export default function Home() {
         <div className={styles.heroBackground}></div>
         
         <h1 className={`${styles.heroTitle} headline-lg animate-fade-in`}>
-          Premium Video Production System.
-          <br />
-          Now in Beta.
+          Performance Creative <span className={styles.highlight}>System.</span>
         </h1>
         
-        <p className={`${styles.heroSubtitle} body-lg animate-fade-in`} style={{ animationDelay: '0.1s' }}>
-          We are launching our premium video production services. Join the waitlist to get early access and tell us about your project needs.
+        <h2 className={`${styles.heroSubtitle} headline-md animate-fade-in`} style={{ animationDelay: '0.1s' }}>
+          From High-Converting Ads to Cinematic Brand Films. Now in Beta.
+        </h2>
+
+        <p className={`${styles.heroDescription} body-lg animate-fade-in`} style={{ animationDelay: '0.15s' }}>
+          We don't just make pretty videos. We build data-driven video creatives that stop the scroll and drive results. Join the waitlist for early access.
         </p>
 
         <div className={`${styles.formContainer} animate-fade-in`} style={{ animationDelay: '0.2s' }}>

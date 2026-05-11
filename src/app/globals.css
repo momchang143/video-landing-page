@@ -1,22 +1,22 @@
 :root {
-  --surface: #f9f9fb;
-  --surface-dim: #d9dadc;
-  --surface-bright: #f9f9fb;
-  --surface-container-lowest: #ffffff;
-  --surface-container-low: #f3f3f5;
-  --surface-container: #eeeef0;
-  --surface-container-high: #e8e8ea;
-  --surface-container-highest: #e2e2e4;
-  --on-surface: #1a1c1d;
-  --on-surface-variant: #46464a;
+  --surface: #FFFCF7;
+  --surface-dim: #F2EFE8;
+  --surface-bright: #FFFCF7;
+  --surface-container-lowest: #FFFCF7;
+  --surface-container-low: #FDFBF5;
+  --surface-container: #F8F5EE;
+  --surface-container-high: #EBE8E0;
+  --surface-container-highest: #E2E0D8;
+  --on-surface: #1E1D1A;
+  --on-surface-variant: #4A4A45;
   --inverse-surface: #2f3132;
   --inverse-on-surface: #f0f0f2;
   --outline: #77767b;
   --outline-variant: #c7c6ca;
   --surface-tint: #5f5e60;
-  --primary: #030304;
+  --primary: #121211;
   --on-primary: #ffffff;
-  --primary-container: #1d1d1f;
+  --primary-container: #2A2A26;
   --on-primary-container: #868587;
   --inverse-primary: #c8c6c8;
   --secondary: #005cba;
@@ -43,17 +43,19 @@
   --tertiary-fixed-dim: #c7c6cb;
   --on-tertiary-fixed: #1a1b1f;
   --on-tertiary-fixed-variant: #46464b;
-  --background: #f9f9fb;
-  --on-background: #1a1c1d;
-  --surface-variant: #e2e2e4;
+  --background: #FFFCF7;
+  --on-background: #1E1D1A;
+  --surface-variant: #E2E0D8;
 
   /* Typography Variables */
-  --font-family: 'Metropolis', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --text-display: 700 64px/1.1 var(--font-family);
+  --font-family: var(--font-inter), 'Metropolis', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: var(--font-playfair), 'Playfair Display', Georgia, serif;
+  
+  --text-display: 700 64px/1.1 var(--font-serif);
   --text-display-ls: -0.02em;
   
-  --text-headline-lg: 700 40px/1.2 var(--font-family);
-  --text-headline-lg-mobile: 700 32px/1.2 var(--font-family);
+  --text-headline-lg: 700 48px/1.15 var(--font-serif);
+  --text-headline-lg-mobile: 700 36px/1.15 var(--font-serif);
   --text-headline-lg-ls: -0.01em;
 
   --text-headline-md: 600 24px/1.3 var(--font-family);
